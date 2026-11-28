@@ -3,157 +3,181 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teeter Blocks</title>
-<meta name="description" content="Teeter Blocks: spin the blocks, set off chain reactions, and keep the tower standing. A balance puzzle for all ages by App Studio 427. Support, press kit and contact.">
+<title>Teeter Blocks: keep the tower standing</title>
+<meta name="description" content="Teeter Blocks: spin the blocks, set off chain reactions, and keep the tower standing. A balance puzzle for all ages by App Studio 427, coming soon to iPhone, iPad and Mac. Support, press kit and contact.">
 <meta property="og:title" content="Teeter Blocks">
-<meta property="og:description" content="Spin the blocks. Keep the tower standing. A balance puzzle for all ages.">
-<meta property="og:image" content="https://appstudio427.github.io/teeter-blocks-support/media/hero.jpg">
+<meta property="og:description" content="One spin. One chain. One very narrow point. Coming soon to iPhone, iPad and Mac.">
+<meta property="og:image" content="https://appstudio427.github.io/teeter-blocks-support/media/poster.jpg">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="icon.png">
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <img src="icon.png" alt="Teeter Blocks icon">
-    <div>
-      <h1>Teeter Blocks</h1>
-      <p>A balance puzzle for all ages, by App Studio 427</p>
-    </div>
-  </header>
-  <nav>
-    <a href="#modes">The game</a>
+  <nav class="topbar">
+    <a class="brand" href="index.html"><img src="icon.png" alt="">Teeter Blocks</a>
     <a href="#trailer">Trailer</a>
-    <a href="#press">Press kit</a>
-    <a href="#contact">Contact</a>
-    <a href="#faq">Common questions</a>
-    <a href="privacy.html">Privacy policy</a>
+    <a href="#game" class="hide-sm">The game</a>
+    <a href="#press" class="hide-sm">Press kit</a>
+    <a href="#support">Support</a>
+    <a href="privacy.html">Privacy</a>
   </nav>
 
-  <img class="hero" src="media/hero.jpg" alt="Teeter Blocks key art: a leaning tower of colored blocks balanced on a narrow plinth under a starry sky, with the words Keep the tower standing" width="1600" height="900">
-  <p class="lede">Pull a block toward its neighbor and the two spin and switch places. When two of the same color touch, they burst, and the blocks above fall into new matches, chain after chain. But every block you clear shifts the tower's weight, and it stands on a narrow point. Clear too much, too fast, and it goes over.</p>
-
-  <h2 id="modes">Three ways to play</h2>
-  <div class="modes">
-    <div class="card">
-      <h3>Daily Tower</h3>
-      <p>A new tower every day, the same one for every player, built in the shape of something: a castle, a rocket, a cat. Clear every block to win. Monday is the gentlest, Sunday the hardest, and your streak counts the days you clear it.</p>
+  <header class="marquee">
+    <img class="poster" src="media/poster.jpg" width="2400" height="1500"
+      alt="Teeter Blocks movie-style poster: a tall leaning tower of colored blocks on a narrow plinth under searchlights, with the words Keep the tower standing and Coming soon to iPhone, iPad and Mac">
+    <p class="lede">Pull a block toward its neighbor and the two spin and switch places. When two of the same color touch, they burst, and the blocks above fall into new matches, chain after chain. But every block you clear shifts the tower's weight, and it stands on a narrow point. Clear too much, too fast, and it goes over.</p>
+    <div class="cta">
+      <span class="btn soon" aria-disabled="true"><small>Coming soon on the</small><b>App Store</b></span>
+      <span class="btn soon" aria-disabled="true"><small>For</small><b>iPhone, iPad and Mac</b></span>
     </div>
-    <div class="card">
-      <h3>Adventure</h3>
-      <p>Bring the gold keys down to the ground before your moves run out. Grey stone takes two nearby bursts to break, and later levels add more of it.</p>
+  </header>
+
+  <section id="trailer">
+    <h2><span class="kicker">NOW SHOWING</span>The trailer</h2>
+    <p class="sub">Thirty-seven seconds of spins, chains and one very bad decision.</p>
+    <div class="showing">
+      <video src="media/trailer.mp4" poster="media/trailer.jpg" controls preload="none" playsinline width="1920" height="1080">
+        Your browser can't play this video. <a href="media/trailer.mp4">Download the trailer</a>.
+      </video>
+      <div class="onesheet"><img src="media/poster-one-sheet.jpg" width="1000" height="1482" loading="lazy"
+        alt="The Teeter Blocks theater poster, with the cast and crew billing"></div>
     </div>
-    <div class="card">
-      <h3>Endless</h3>
-      <p>After every move, a handful of new blocks drops onto the tower, anywhere from 2 to 12. Let it grow too tall and it swings to the edge: cut it down a row on your next move or it goes over.</p>
-    </div>
-  </div>
-
-  <div class="card" style="margin-top:14px">
-    <h3>Nothing is hidden</h3>
-    <p>Hold a block and the balance meter shows a ghost needle: where the tower will settle if you make that move. Every Adventure level and every Daily Tower has been played through before you see it, so there is always a way to win without buying anything, and every Daily Tower can be cleared without using a single special. Set off a chain of x5 or more and a special drops in: the bigger the combo, the better the special. Your kit of specials, <strong>Braces</strong> and <strong>Shuffles</strong> is there when you need a hand: a brace drops two fresh rows onto the tower, and a shuffle deals new colors when you're out of moves. Colors are also marked with shapes, so the board reads clearly for color-blind players.</p>
-  </div>
-
-  <div class="gallery">
-    <figure><img src="media/01-cascade.jpg" alt="A chain reaction in Adventure: one spin sets off the whole tower" width="1280" height="720" loading="lazy"><figcaption>One spin sets off the whole tower</figcaption></figure>
-    <figure><img src="media/02-lean.jpg" alt="A chain of four leaves the tower leaning: clear too much and it topples" width="1280" height="720" loading="lazy"><figcaption>Clear too much and it topples</figcaption></figure>
-    <figure><img src="media/03-aim.jpg" alt="Aiming a spin while the balance needle previews the result" width="1280" height="720" loading="lazy"><figcaption>See the cost before you commit</figcaption></figure>
-    <figure><img src="media/04-daily.jpg" alt="The Daily Tower: a new tower every day, the same for every player" width="1280" height="720" loading="lazy"><figcaption>A new tower every single day</figcaption></figure>
-    <figure><img src="media/05-endless.jpg" alt="Endless mode with a best chain of eleven" width="1280" height="720" loading="lazy"><figcaption>How high before it falls?</figcaption></figure>
-  </div>
-
-  <h2 id="trailer">Trailer</h2>
-  <video class="trailer" src="media/trailer.mp4" poster="media/hero.jpg" controls preload="none" playsinline width="1600" height="900">
-    Your browser can't play this video. <a href="media/trailer.mp4">Download the trailer</a>.
-  </video>
-
-  <h2 id="press">Press kit</h2>
-  <div class="card">
-    <p>Free to use in coverage, reviews and listings of Teeter Blocks. Please don't alter the logo.</p>
-    <ul class="press">
-      <li><a href="press/teeter-blocks-key-art-3840x2160.png" download>Key art, 3840 × 2160</a><span class="size">PNG · 7.1 MB</span></li>
-      <li><a href="press/teeter-blocks-logo-600x400.png" download>Logo, transparent, 600 × 400</a><span class="size">PNG · 145 KB</span></li>
-      <li><a href="press/teeter-blocks-icon-512.png" download>App icon, 512 × 512</a><span class="size">PNG · 293 KB</span></li>
-      <li><a href="press/teeter-blocks-feature-1024x500.png" download>Banner, 1024 × 500</a><span class="size">PNG · 604 KB</span></li>
-      <li><a href="media/trailer.mp4" download>Trailer, 1080p with music</a><span class="size">MP4 · 4.8 MB</span></li>
-      <li><span>Screenshots, landscape 3840 × 2160:
-        <a href="press/screenshots/landscape-01-cascade.png" download>1</a>
-        <a href="press/screenshots/landscape-02-lean.png" download>2</a>
-        <a href="press/screenshots/landscape-03-aim.png" download>3</a>
-        <a href="press/screenshots/landscape-04-daily.png" download>4</a>
-        <a href="press/screenshots/landscape-05-endless.png" download>5</a></span><span class="size">PNG · about 2.4 MB each</span></li>
-      <li><span>Screenshots, portrait 2160 × 3840:
-        <a href="press/screenshots/portrait-01-cascade.png" download>1</a>
-        <a href="press/screenshots/portrait-02-lean.png" download>2</a>
-        <a href="press/screenshots/portrait-03-aim.png" download>3</a>
-        <a href="press/screenshots/portrait-04-daily.png" download>4</a>
-        <a href="press/screenshots/portrait-05-endless.png" download>5</a></span><span class="size">PNG · about 3 MB each</span></li>
-    </ul>
-    <p class="muted" style="font-size:15px;margin-top:12px">Press and partnership questions: <a href="mailto:support@appstudio427.com">support@appstudio427.com</a></p>
-  </div>
-
-  <section id="contact" class="card contact" style="margin-top:36px">
-    <h3>Contact us</h3>
-    Email <a href="mailto:support@appstudio427.com">support@appstudio427.com</a>
-    <p class="muted" style="font-size:15px;margin:8px 0 0">Please tell us the device you play on, the game mode and level, and what happened. A screenshot helps a lot.</p>
   </section>
 
-  <h2 id="faq">Common questions</h2>
+  <section id="previews">
+    <h2><span class="kicker">COMING ATTRACTIONS</span>See it play</h2>
+    <p class="sub">Real gameplay, recorded straight from the game.</p>
+    <div class="previews">
+      <figure>
+        <video src="media/preview-iphone.mp4" poster="media/preview-iphone.jpg" controls muted playsinline preload="none" width="590" height="1278"></video>
+        <figcaption>On iPhone<span>Every mode in under thirty seconds.</span></figcaption>
+      </figure>
+      <figure>
+        <video src="media/preview-mac.mp4" poster="media/preview-mac.jpg" controls muted playsinline preload="none" width="1280" height="720"></video>
+        <figcaption>On Mac<span>Play with a mouse, a trackpad or entirely by keyboard. No ads.</span></figcaption>
+      </figure>
+    </div>
+  </section>
 
-  <div class="card">
-    <h3>Are there ads?</h3>
-    <p>On iPhone and iPad the free version shows a full-screen ad at most once every 20 minutes, and only after you tap <strong>Retry</strong> or <strong>Menu</strong>. Never during play and never when you open the game. You can also choose to watch a rewarded ad in the reload panel for one more of each item. Every ad is limited to general-audience content and is never personalised. The Mac version has no ads. See the <a href="privacy.html">privacy policy</a>.</p>
-  </div>
+  <section id="game">
+    <h2><span class="kicker">THE FEATURE PRESENTATION</span>Three ways to play</h2>
+    <p class="sub">A balance puzzle for all ages. No sign-in, no chat, and it plays completely offline.</p>
+    <div class="modes">
+      <div class="card">
+        <h3>Daily Tower</h3>
+        <p>A new tower every day, the same one for every player, built in the shape of something: a castle, a rocket, a cat. Clear every block to win. Monday is the gentlest, Sunday the hardest, and your streak counts the days you clear it.</p>
+      </div>
+      <div class="card">
+        <h3>Adventure</h3>
+        <p>Bring the gold keys down to the ground before your moves run out. Grey stone takes two nearby bursts to break, and later levels add more of it.</p>
+      </div>
+      <div class="card">
+        <h3>Endless</h3>
+        <p>After every move, a handful of new blocks drops onto the tower, anywhere from 2 to 12. Let it grow too tall and it swings to the edge: cut it down a row on your next move or it goes over.</p>
+      </div>
+    </div>
 
-  <div class="card">
-    <h3>How do I remove ads?</h3>
-    <p>Tap <strong>Go Ad Free</strong> on the main menu. It's an optional subscription through the App Store for $0.99 a month (shown in your local currency), and it removes the ads between rounds and changes nothing else. Rewarded ads stay available if you choose to watch one. The whole game is free to play without it.</p>
-  </div>
+    <div class="card" style="margin-top:14px">
+      <h3>Nothing is hidden</h3>
+      <p>Hold a block and the balance meter shows a ghost needle: where the tower will settle if you make that move. Every Adventure level and every Daily Tower has been played through before you see it, so there is always a way to win without buying anything, and every Daily Tower can be cleared without using a single special. Set off a chain of x5 or more and a special drops in: the bigger the combo, the better the special. Your kit of specials, <strong>Braces</strong> and <strong>Shuffles</strong> is there when you need a hand: a brace drops two fresh rows onto the tower, and a shuffle deals new colors when you're out of moves. Colors are also marked with shapes, so the board reads clearly for color-blind players.</p>
+    </div>
 
-  <div class="card">
-    <h3>How do I cancel the subscription?</h3>
-    <p>On iPhone or iPad, open <strong>Settings</strong>, tap your name, then <strong>Subscriptions</strong>, and choose Teeter Blocks. You keep ad-free play until the end of the period you've paid for. Deleting the game does not cancel the subscription.</p>
-  </div>
+    <div class="gallery" style="margin-top:22px">
+      <figure><img src="media/shot-01-cascade.jpg" width="660" height="1434" loading="lazy" alt="A chain reaction in Adventure: one spin sets off the whole tower"><figcaption>One spin sets off the whole tower</figcaption></figure>
+      <figure><img src="media/shot-02-topple.jpg" width="660" height="1434" loading="lazy" alt="A chain of six breaks part of the tower away and the balance needle swings toward the edge"><figcaption>Clear too much and it goes over</figcaption></figure>
+      <figure><img src="media/shot-03-aim.jpg" width="660" height="1434" loading="lazy" alt="Holding a block: the ghost needle on the balance meter previews where the tower will settle"><figcaption>See the cost before you commit</figcaption></figure>
+      <figure><img src="media/shot-04-daily.jpg" width="660" height="1434" loading="lazy" alt="The Daily Tower, built in the shape of a picture"><figcaption>A new tower every day</figcaption></figure>
+      <figure><img src="media/shot-05-endless.jpg" width="660" height="1434" loading="lazy" alt="Endless mode: new blocks rain onto a tall tower"><figcaption>How tall can it grow?</figcaption></figure>
+      <figure><img src="media/shot-06-special.jpg" width="660" height="1434" loading="lazy" alt="A star special lobbed onto the tower"><figcaption>Big combos earn specials</figcaption></figure>
+    </div>
+  </section>
 
-  <div class="card">
-    <h3>I reinstalled or got a new device. Where's my ad-free play?</h3>
-    <p>It's tied to your Apple Account. Open the game while online and signed in to the same Apple Account, tap <strong>Go Ad Free</strong>, then <strong>Restore</strong>. You won't be charged again. If it doesn't come back, close the game fully and reopen it, or email us.</p>
-  </div>
+  <section id="press">
+    <h2><span class="kicker">PRESS</span>Press kit</h2>
+    <div class="card">
+      <p>Free to use in coverage, reviews and listings of Teeter Blocks. Please don't alter the logo.</p>
+      <ul class="press">
+        <li><a href="press/teeter-blocks-key-art-2400x1500.png" download>Key art (poster), 2400 × 1500</a><span class="size">PNG · 2.2 MB</span></li>
+        <li><a href="press/teeter-blocks-poster-2000x2963.png" download>Theater poster, 2000 × 2963</a><span class="size">PNG · 3.3 MB</span></li>
+        <li><a href="press/teeter-blocks-logo-600x400.png" download>Logo, transparent, 600 × 400</a><span class="size">PNG · 149 KB</span></li>
+        <li><a href="press/teeter-blocks-icon-512.png" download>App icon, 512 × 512</a><span class="size">PNG · 300 KB</span></li>
+        <li><a href="press/teeter-blocks-trailer-1080p.mp4" download>Trailer, 1080p with music</a><span class="size">MP4 · 42 MB</span></li>
+        <li><a href="press/screenshots-iphone.zip" download>Screenshots, iPhone, 1320 × 2868 (6)</a><span class="size">ZIP · 10.8 MB</span></li>
+        <li><a href="press/screenshots-ipad.zip" download>Screenshots, iPad, 2064 × 2752 (6)</a><span class="size">ZIP · 15.4 MB</span></li>
+        <li><a href="press/screenshots-mac.zip" download>Screenshots, Mac, 2880 × 1800 (6)</a><span class="size">ZIP · 13 MB</span></li>
+      </ul>
+      <p class="muted" style="font-size:15px;margin-top:12px">Press and partnership questions: <a href="mailto:support@appstudio427.com">support@appstudio427.com</a></p>
+    </div>
+  </section>
 
-  <div class="card">
-    <h3>How do specials, braces and shuffles work?</h3>
-    <p>Tap <strong>Specials</strong> to throw a pivot, level, star or tremor onto the tower, then tap it to fire. Tap <strong>i</strong> next to each to read what it does. On iPhone and iPad you start with 10 of each special, brace and shuffle; open <strong>Specials › Reload</strong> to watch an ad for one more of each, or buy a pack of 10, 100 or 1000. On Mac you start with 5 of each, each item refills by one every hour up to 5, and packs can be bought there too. Packs are one-time purchases with no random items, kept on the device you bought them on.</p>
-  </div>
+  <section id="support">
+    <h2><span class="kicker">THE BOX OFFICE</span>Support</h2>
+    <div class="card contact" id="contact">
+      <h3>Contact us</h3>
+      Email <a href="mailto:support@appstudio427.com">support@appstudio427.com</a>
+      <p class="muted" style="font-size:15px;margin:8px 0 0">Please tell us the device you play on, the game mode and level, and what happened. A screenshot helps a lot.</p>
+    </div>
 
-  <div class="card">
-    <h3>Does it need the internet?</h3>
-    <p>No. Teeter Blocks plays completely offline, and your progress is saved on your device. Ads only appear when the device happens to be online.</p>
-  </div>
+    <h3 id="faq" style="margin:34px 0 4px;font-size:22px">Common questions</h3>
 
-  <div class="card">
-    <h3>What controls can I use?</h3>
-    <p>Drag with a finger or mouse, or play entirely by keyboard:</p>
-    <dl class="keys">
-      <dt>Arrows</dt><dd>move between blocks</dd>
-      <dt>Enter, then an arrow</dt><dd>pick up a block, then spin it that way (Enter on a special fires it)</dd>
-      <dt>B</dt><dd>brace</dd>
-      <dt>H</dt><dd>shuffle</dd>
-      <dt>X</dt><dd>specials and reloads</dd>
-      <dt>R / M</dt><dd>retry / menu</dd>
-      <dt>N / S</dt><dd>music / sound effects on or off</dd>
-      <dt>Tab</dt><dd>move between buttons</dd>
-    </dl>
-  </div>
+    <div class="card">
+      <h3>Are there ads?</h3>
+      <p>On iPhone and iPad the free version shows a full-screen ad at most once every 20 minutes, and only after you tap <strong>Retry</strong> or <strong>Menu</strong>. Never during play and never when you open the game. You can also choose to watch a rewarded ad in the reload panel for one more of each item. Every ad is limited to general-audience content and is never personalised. The Mac version has no ads. See the <a href="privacy.html">privacy policy</a>.</p>
+    </div>
 
-  <div class="card">
-    <h3>Is it safe for kids?</h3>
-    <p>Yes. There's no sign-in, no chat and no way to talk to other players, and the game collects no personal information. Ads are limited to general-audience content and are never personalised. Purchases go through Apple's own checkout, so Screen Time and Ask to Buy apply.</p>
-  </div>
+    <div class="card">
+      <h3>How do I remove ads?</h3>
+      <p>Tap <strong>Go Ad Free</strong> on the main menu. It's an optional subscription through the App Store for $0.99 a month (shown in your local currency), and it removes the ads between rounds and changes nothing else. Rewarded ads stay available if you choose to watch one. The whole game is free to play without it.</p>
+    </div>
+
+    <div class="card">
+      <h3>How do I cancel the subscription?</h3>
+      <p>On iPhone or iPad, open <strong>Settings</strong>, tap your name, then <strong>Subscriptions</strong>, and choose Teeter Blocks. You keep ad-free play until the end of the period you've paid for. Deleting the game does not cancel the subscription.</p>
+    </div>
+
+    <div class="card">
+      <h3>I reinstalled or got a new device. Where's my ad-free play?</h3>
+      <p>It's tied to your Apple Account. Open the game while online and signed in to the same Apple Account, tap <strong>Go Ad Free</strong>, then <strong>Restore</strong>. You won't be charged again. If it doesn't come back, close the game fully and reopen it, or email us.</p>
+    </div>
+
+    <div class="card">
+      <h3>How do specials, braces and shuffles work?</h3>
+      <p>Tap <strong>Specials</strong> to throw a pivot, level, star or tremor onto the tower, then tap it to fire. Tap <strong>i</strong> next to each to read what it does. On iPhone and iPad you start with 10 of each special, brace and shuffle; open <strong>Specials › Reload</strong> to watch an ad for one more of each, or buy a pack of 10, 100 or 1000. On Mac you start with 5 of each, each item refills by one every hour up to 5, and packs can be bought there too. Packs are one-time purchases with no random items, kept on the device you bought them on.</p>
+    </div>
+
+    <div class="card">
+      <h3>Does it need the internet?</h3>
+      <p>No. Teeter Blocks plays completely offline, and your progress is saved on your device. Ads only appear when the device happens to be online.</p>
+    </div>
+
+    <div class="card">
+      <h3>What controls can I use?</h3>
+      <p>Drag with a finger or mouse, or play entirely by keyboard:</p>
+      <dl class="keys">
+        <dt>Arrows</dt><dd>move between blocks</dd>
+        <dt>Enter, then an arrow</dt><dd>pick up a block, then spin it that way (Enter on a special fires it)</dd>
+        <dt>B</dt><dd>brace</dd>
+        <dt>H</dt><dd>shuffle</dd>
+        <dt>X</dt><dd>specials and reloads</dd>
+        <dt>R / M</dt><dd>retry / menu</dd>
+        <dt>N / S</dt><dd>music / sound effects on or off</dd>
+        <dt>Tab</dt><dd>move between buttons</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h3>Is it safe for kids?</h3>
+      <p>Yes. There's no sign-in, no chat and no way to talk to other players, and the game collects no personal information. Ads are limited to general-audience content and are never personalised. Purchases go through Apple's own checkout, so Screen Time and Ask to Buy apply.</p>
+    </div>
+  </section>
 
   <footer>
-    Teeter Blocks is made by App Studio 427.
-    · <a href="privacy.html">Privacy policy</a>
-    · <a href="mailto:support@appstudio427.com">support@appstudio427.com</a>
+    <span>Teeter Blocks is made by App Studio 427.</span>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="mailto:support@appstudio427.com">support@appstudio427.com</a>
+    <span class="right">© 2026 App Studio 427</span>
   </footer>
 </div>
 </body>
